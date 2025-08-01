@@ -1,0 +1,40 @@
+# Zone.Identifier files (Windows/WSL artifacts)
+*.Zone.Identifier
+
+# macOS files
+.DS_Store
+__MACOSX/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# MongoDB files (optional - you might want to keep the dump)
+# *.tgz
+
+# Docker volumes
+.docker/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Log files
+*.log
+
+# Compressed archives (optional - you might want to keep A4.zip)
+# *.zip
